@@ -1,6 +1,6 @@
 # 💰 Expense Tracker
 
-Aplicação simples para adicionar e visualizar despesas pessoais, permitindo o controle básico de gastos com categorias e cálculo automático do total.
+Aplicação simples para registrar e visualizar despesas, simulando um sistema de reembolso corporativo com categorização e cálculo automático de totais.
 
 ---
 
@@ -14,7 +14,7 @@ Aplicação simples para adicionar e visualizar despesas pessoais, permitindo o 
 
 ## 🎯 Objetivo
 
-O principal objetivo deste projeto foi aprimorar as habilidades em JavaScript, especialmente na manipulação do DOM, eventos e lógica de programação.
+Projeto desenvolvido para praticar JavaScript na construção de uma aplicação de controle de despesas, com foco em lógica, manipulação de dados e atualização dinâmica da interface
 
 ---
 
